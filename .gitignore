@@ -1,0 +1,17 @@
+# KiCad: lock files, local state, backups, history
+*.lck
+~*.lck
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+_autosave-*
+*.bak
+*-rescue.*
+# Generated (re-create from KiCad when needed)
+*.net
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
