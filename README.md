@@ -71,4 +71,4 @@ This hardware design is licensed under the [CERN Open Hardware Licence Version 2
 
 ## Author
 
-**Fahim Mumtahar Siam** ([GitHub](https://github.com/mumtacir) · [LinkedIn](https://www.linkedin.com/in/fahim-mumtahar-siam-613301370)) — Electrical & Electronic Engineering student. Also creates Bengali-language STEM education videos.
+**Fahim Mumtahar Siam** ([GitHub](https://github.com/mumtacir) · [LinkedIn](https://www.linkedin.com/in/fahim-mumtahar-siam-613301370)) — Electrical Engineering student, NED University of Engineering & Technology. Also creates Bengali-language STEM education videos.
